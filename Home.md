@@ -1,1 +1,1 @@
-Welcome to the app-hawk wiki!
+[使用不说明](../使用不说明)
